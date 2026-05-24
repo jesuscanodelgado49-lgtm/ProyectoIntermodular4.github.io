@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #050505;
+    color: #fff;
+    overflow-x: hidden;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.9);
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+nav a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff3333;
+}
+
+/* Dashboard Section */
+.dashboard-section {
+    padding: 120px 5% 5rem;
+    min-height: 80vh;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid #333;
+    padding-bottom: 1rem;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+.stat-box {
+    text-align: right;
+}
+
+.stat-box span {
+    display: block;
+    font-size: 2.5rem;
+    font-family: 'Oswald', sans-serif;
+    color: #ff3333;
+    line-height: 1;
+}
+
+.stat-box label {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #888;
+}
+
+/* Table */
+.table-container {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 1.5rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #222;
+}
+
+th {
+    background: #0a0a0a;
+    font-size: 0.8rem;
+    color: #888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+td {
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+tr:hover td {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.delete-btn {
+    background: transparent;
+    border: 1px solid #ff3333;
+    color: #ff3333;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #ff3333;
+    color: #fff;
+}
+
+.empty-state {
+    padding: 4rem;
+    text-align: center;
+    color: #666;
+    font-style: italic;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    padding: 2rem;
+    text-align: center;
+    background: #000;
+    border-top: 1px solid #222;
+    color: #666;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORION Admin | Panel de Reservas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="logo">ORION <span style="color: #ff3333;">SECURE ADMIN</span></div>
+        <nav>
+            <ul>
+                <li><a href="../proyecto intermodular/index.html">VOLVER A LA PÁGINA PRINCIPAL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard-section">
+            <div class="dashboard-header">
+                <h2>REGISTRO DE RESERVAS</h2>
+                <div class="stats">
+                    <div class="stat-box">
+                        <span id="total-count">0</span>
+                        <label>TOTAL RESERVAS</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table id="reservations-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>NOMBRE</th>
+                            <th>CORREO ELECTRÓNICO</th>
+                            <th>FECHA SOLICITADA</th>
+                            <th>MOTIVO</th>
+                            <th>REGISTRO (TIMESTAMP)</th>
+                            <th>ACCIONES</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reservations-body">
+                        <!-- Reservations will be loaded here via JS -->
+                    </tbody>
+                </table>
+                <div id="empty-state" class="empty-state hidden">
+                    No hay reservas registradas en la base de datos.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">ORION INTERNAL NETWORK © 2026</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
